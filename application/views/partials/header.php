@@ -12,7 +12,7 @@
             box-sizing: border-box;
 
         }
-        /* ======== RESET & BODY ======== */
+
         html, body {
             height: 100%;
             margin: 0 !important;
@@ -24,7 +24,6 @@
             color: #222;
         }
 
-        /* ======== HEADER ======== */
         header {
             background: rgba(255,255,255,0.8);
             backdrop-filter: blur(10px);
@@ -70,7 +69,6 @@
             transform: translateY(-2px);
         }
 
-        /* ======== MAIN CONTAINER ======== */
         .content-wrapper {
             flex: 1;
             display: flex;
@@ -111,7 +109,6 @@
             transform: translateY(-8px);
         }
 
-        /* ======== FOOTER ======== */
         footer {
             background: rgba(255,255,255,0.9);
             backdrop-filter: blur(10px);
@@ -125,43 +122,40 @@
             margin-top: auto;
             position: relative;
         }
-        /* ======== RESPONSIVE ======== */
-            body, html {
-                margin: 0;
-                padding: 0;
-                width: 100%;
-                overflow-x: hidden;
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
         }
 
-            .content-wrapper,
-            .container {
-                width: 100vw !important;
-                max-width: 100vw !important;
-                margin: 0 !important;
-                padding-left: 0 !important;
-                padding-right: 0 !important;
-                box-sizing: border-box;
-                background: none;
+        .content-wrapper,
+        .container {
+            width: 100vw !important;
+            max-width: 100vw !important;
+            margin: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            box-sizing: border-box;
+            background: none;
         }
 
-            .lagu-list {
-                display: grid;
-                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
-                gap: 30px;
-                padding: 40px;
-                width: 100%;
-                box-sizing: border-box;
-                justify-items: center;
+        .lagu-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+            gap: 30px;
+            padding: 40px;
+            width: 100%;
+            box-sizing: border-box;
+            justify-items: center;
         }
 
-            main, section {
-                width: 100%;
-                border-radius: 0 !important;
-                box-shadow: none !important;
+        main, section {
+            width: 100%;
+            border-radius: 0 !important;
+            box-shadow: none !important;
         }
-</style>
-
-
     </style>
 </head>
 <body class="has-fixed-footer">

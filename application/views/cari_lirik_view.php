@@ -5,7 +5,6 @@
   <title>Cari Lirik Lagu - DWS MUSIC</title>
   <style>
 
-/* Gaya dasar untuk halaman */
 html, body {
   height: 100%;
   margin: 0;
@@ -16,7 +15,6 @@ html, body {
   flex-direction: column;
 }
 
-/* Kotak utama semua konten */
 .container {
   flex: 1;
   max-width: 1000px;
@@ -29,7 +27,6 @@ html, body {
   backdrop-filter: blur(8px);
 }
 
-/* Judul halaman */
 h2 {
   font-size: 30px;
   font-weight: 700;
@@ -43,7 +40,6 @@ h2 {
   text-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
-/* Garis bawah dekoratif pada judul */
 h2::after {
   content: "";
   position: absolute;
@@ -56,12 +52,10 @@ h2::after {
   border-radius: 4px;
 }
 
-/* Form pencarian */
 form {
-  margin-bottom: 40px;
+  margin-bottom: 15px;
 }
 
-/* Input Pencarian */
 input[type="text"] {
   width: 50%;
   padding: 10px;
@@ -70,7 +64,6 @@ input[type="text"] {
   outline: none;
 }
 
-/* Tombol Cari */
 button {
   padding: 10px 20px;
   background: #a14a4a;
@@ -85,16 +78,14 @@ button:hover {
   background: #c77a7a;
 }
 
-/* Daftar hasil pencarian */
 .lagu-list {
   display: flex;
   flex-direction: column;`
   align-items: center;
   justify-self: center;
-  gap: 25px;
+  gap: 15px;
 }
 
- /* Kartu tiap lagu */
 .lagu-card {
   margin: 0 auto;
   background: rgba(199, 122, 122, 0.15);
@@ -107,20 +98,17 @@ button:hover {
   text-align: left;
 }
 
-/* Efek hover kartu */
 .lagu-card:hover {
   transform: translateY(-6px);
   background: rgba(199, 122, 122, 0.25);
 }
 
-/* Judul lagu */
 .lagu-card h3 {
   color: #a14a4a;
   font-size: 18px;
   margin: 10px 0 5px;
 }
 
-/* Penyanyi + potongan lirik */
 .lagu-card p {
   font-size: 14px;
   color: #555;
@@ -129,7 +117,6 @@ button:hover {
   text-overflow: ellipsis;
 }
 
-/* Tombol lihat detail */
 .lihat-btn {
   display: inline-block;
   margin-top: 10px;
@@ -158,25 +145,17 @@ footer {
 
 <div class="container">
   <h2>🎵 Cari Lirik Lagu</h2>
-
-  <!-- Form pencarian judul / penyanyi -->
   <form method="get" action="<?php echo site_url('lagu/cari_lirik'); ?>">
     <input type="text" name="keyword" placeholder="Masukkan judul atau penyanyi..." value="<?php echo isset($keyword) ? htmlspecialchars($keyword) : ''; ?>">
     <button type="submit">Cari</button>
   </form>
-
-  <!-- Jika hasil ditemukan -->
   <?php if (isset($hasil) && !empty($hasil)): ?>
     <div class="lagu-list">
-      <!-- Loop tampilkan semua hasil pencarian -->
       <?php foreach ($hasil as $lagu): ?>
         <div class="lagu-card">
-          <!-- Judul lagu -->
           <h3><?php echo htmlspecialchars($lagu->judul_lagu); ?></h3>
-          <!-- Penyanyi dan potongan lirik -->
           <p><strong><?php echo htmlspecialchars($lagu->penyanyi); ?></strong></p>
           <p><?php echo substr(strip_tags($lagu->lirik), 0, 80); ?>...</p>
-          <!-- Tombol menuju halaman detail lagu -->
           <a href="<?php echo site_url('lagu/detail/' . $lagu->id_lagu); ?>" class="lihat-btn">Lihat Selengkapnya</a>
         </div>
       <?php endforeach; ?>

@@ -13,7 +13,7 @@
   }
 
   .container {
-    max-width: 800px; /* biar nggak full */
+    max-width: 800px;
     margin: 80px auto;
     padding: 30px;
     background: #ffffff;
