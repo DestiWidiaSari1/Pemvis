@@ -5,49 +5,47 @@
   <title>Hubungi Kami - DWS MUSIC</title>
   <style>
     body {
-        margin: 0;
-        font-family: Arial, Helvetica, sans-serif;
-        background: linear-gradient(135deg, #ececec, #f9f9f9);
-        color: #222;
-        min-height: 100vh;       /* penuh tinggi layar */
-        box-sizing: border-box;
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #ececec, #f9f9f9);
+      color: #222;
+      min-height: 100vh;       
+      box-sizing: border-box;
     }
 
     .content-wrapper {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        min-height: calc(100- 180vh); /* 180px kira-kira tinggi header+footer */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: calc(100- 180vh); 
     }
 
     .container {
-    width: 90%;              /* bukan 100%, biar agak masuk dari pinggir */
-    max-width: 700px;        /* biar gak terlalu kecil juga */
-    margin: 60px auto;
-    background: rgba(255, 255, 255, 0.95);
-    border-radius: 20px;
-    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
-    padding: 40px;
-    text-align: center;
-    backdrop-filter: blur(6px);
-}
+      width: 90%;              
+      max-width: 700px;        
+      margin: 60px auto;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      padding: 40px;
+      text-align: center;
+      backdrop-filter: blur(6px);
+    }
 
-    /* Tambahkan bagian ini */
     form {
-        display: flex;
-        flex-direction: column;
-        align-items: center;   /* <-- biar input di tengah */
-        gap: 14px;
-        margin-top: 25px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;   
+      gap: 14px;
+      margin-top: 25px;
     }
 
     form input,
     form textarea,
     form button {
-        width: 80%;            /* <-- biar lebih kecil dari container */
-        max-width: 500px;      /* batas maksimal biar tetap rapi */
+      width: 80%;            
+      max-width: 500px;
     }
-
 
     h2 {
       font-size: 28px;
@@ -122,20 +120,20 @@
     }
 
     .info {
-        margin: 25px auto 0 auto;     /* biar tetap di tengah */
-        background: rgba(199, 122, 122, 0.15);
-        border-radius: 12px;
-        padding: 15px;
-        font-size: 14px;
-        color: #333;
-        text-align: left;
-        width: 80%;                   /* sama seperti input form */
-        max-width: 500px;             /* biar sejajar pas */
-        line-height: 1.8;
+      margin: 25px auto 0 auto;     
+      background: rgba(199, 122, 122, 0.15);
+      border-radius: 12px;
+      padding: 15px;
+      font-size: 14px;
+      color: #333;
+      text-align: left;
+      width: 80%;                   
+      max-width: 500px;             
+      line-height: 1.8;
     }
 
     .info p {
-        margin: 6px 0;
+      margin: 6px 0;
     }
 
     .info b {
